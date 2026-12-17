@@ -1,0 +1,100 @@
+{
+  "member": 11,
+  "latitude_rows": [
+    60,
+    61,
+    62,
+    63
+  ],
+  "longitude_columns": [
+    115,
+    116,
+    117,
+    118
+  ],
+  "calendar_days": 729,
+  "fields": [
+    "huss",
+    "pr",
+    "psl",
+    "sfcWind",
+    "tas",
+    "tasmax",
+    "tasmin"
+  ],
+  "training_years": {
+    "2099": {
+      "huss": [
+        "ssp370",
+        2067
+      ],
+      "pr": [
+        "ssp370",
+        2067
+      ],
+      "psl": [
+        "ssp370",
+        2067
+      ],
+      "sfcWind": [
+        "ssp370",
+        2067
+      ],
+      "tas": [
+        "ssp370",
+        2067
+      ],
+      "tasmax": [
+        "ssp370",
+        2067
+      ],
+      "tasmin": [
+        "ssp370",
+        2067
+      ]
+    },
+    "2100": {
+      "huss": [
+        "ssp370",
+        2077
+      ],
+      "pr": [
+        "ssp370",
+        2077
+      ],
+      "psl": [
+        "ssp370",
+        2077
+      ],
+      "sfcWind": [
+        "ssp370",
+        2077
+      ],
+      "tas": [
+        "ssp370",
+        2077
+      ],
+      "tasmax": [
+        "ssp370",
+        2077
+      ],
+      "tasmin": [
+        "ssp370",
+        2077
+      ]
+    }
+  },
+  "max_abs": {
+    "huss": 0.0,
+    "pr": 0.0,
+    "psl": 0.0,
+    "sfcWind": 0.0,
+    "tas": 1.7767695965176244e-05,
+    "tasmax": 1.845586757553974e-05,
+    "tasmin": 1.792264998812243e-05
+  },
+  "calendar_only": true,
+  "checked_values": 81648,
+  "temperature_tolerance_K": 0.0001,
+  "other_fields_exact_match": true
+}

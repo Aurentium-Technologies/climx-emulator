@@ -1,0 +1,12 @@
+test_calendar (__main__.CalendarTests.test_calendar) ... ok
+test_five_day_window (__main__.CalendarTests.test_five_day_window) ... ok
+test_last_year_duration (__main__.CalendarTests.test_last_year_duration) ... ok
+test_aligned_control (__main__.EnsembleTests.test_aligned_control) ... ok
+test_pairing (__main__.EnsembleTests.test_pairing) ... ok
+test_quantiles (__main__.EnsembleTests.test_quantiles) ... ok
+test_short_year_and_member_consistency (__main__.EnsembleTests.test_short_year_and_member_consistency) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.309s
+
+OK

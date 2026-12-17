@@ -1,0 +1,45 @@
+{
+  "rows": 4755456,
+  "members": 256,
+  "levels": [
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.65,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "columns": 136,
+  "temperature_forecasts_compared": 385191936,
+  "different_values_by_index": {
+    "TXx": 0,
+    "TNn": 0,
+    "SU": 0,
+    "TR": 0,
+    "FD": 0,
+    "ID": 0,
+    "WSDI": 0,
+    "CSDI": 0,
+    "GSL": 0,
+    "Rx5day": 40201947,
+    "CDD": 23464130,
+    "CWD": 13512105,
+    "R95p": 40203514,
+    "R10mm": 15987395,
+    "SDII": 39925711
+  },
+  "calendar_only_and_wide_temperature_identical": true,
+  "files": {
+    "climx-uq-calendar.parquet": {
+      "bytes": 1385807141,
+      "sha256": "670d6f95d5254c23baf90b47616bb1e5e2ac910d03292f6da2bd2c4acb0a9838"
+    },
+    "climx-uq.parquet": {
+      "bytes": 1384158249,
+      "sha256": "44d66c38b43f624edb968676a24fe1b2a7d1272f4d8d238faa734cb90347783f"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "plan_sha256": "cc6f9fc67595a95825a0252f1f2bf6269cd81d829cb62d3912dcde9c839fdb64",
+  "members": 256,
+  "years": [
+    2099,
+    2100
+  ],
+  "sites": 48,
+  "tiles": {
+    "15": {
+      "max_main_error": 4.76837158203125e-07,
+      "max_uq_error": 3.814697265625e-06
+    },
+    "36": {
+      "max_main_error": 4.76837158203125e-07,
+      "max_uq_error": 3.814697265625e-06
+    }
+  },
+  "uq_sha256": "670d6f95d5254c23baf90b47616bb1e5e2ac910d03292f6da2bd2c4acb0a9838"
+}

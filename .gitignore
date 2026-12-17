@@ -1,0 +1,20 @@
+# Keep inputs, virtual environments, scratch data and generated forecasts local.
+.venv/
+work/
+climx-data/
+__pycache__/
+*.py[cod]
+*.pending
+*.parquet
+*.nc
+*.npy
+*.zip
+/stage-sha256.json
+/.env
+/.env.*
+/kaggle.json
+
+# Earlier experiments, local submissions and review packages
+/climx-baseline/
+/climx-ready/
+/climx-repro/

@@ -1,0 +1,27 @@
+{
+  "export": {
+    "member": 11,
+    "fields": [
+      "huss",
+      "pr",
+      "psl",
+      "sfcWind",
+      "tas",
+      "tasmax",
+      "tasmin"
+    ],
+    "first": "2099-01-01 12:00:00",
+    "last": "2100-12-30 12:00:00",
+    "days": 729,
+    "cells": 16,
+    "units": {
+      "huss": "1",
+      "pr": "kg m-2 s-1",
+      "psl": "Pa",
+      "sfcWind": "m s-1",
+      "tas": "K",
+      "tasmax": "K",
+      "tasmin": "K"
+    }
+  }
+}

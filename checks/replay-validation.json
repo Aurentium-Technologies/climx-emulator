@@ -1,0 +1,31 @@
+{
+  "entries": {
+    "main": {
+      "file": "climx-main.parquet",
+      "bytes": 238435084,
+      "rows": 4755456,
+      "columns": 16,
+      "sha256": "233be70c08e0585a4c0e6c185628c52821afac4739142779c18465d680485a80"
+    },
+    "uq": {
+      "file": "climx-uq.parquet",
+      "bytes": 1384158252,
+      "rows": 4755456,
+      "columns": 136,
+      "sha256": "bbb644f5a75452309c47acb6d19157827b05a741003604daf5f76e57e53954ff"
+    }
+  },
+  "grid": [
+    192,
+    288
+  ],
+  "start": 2015,
+  "end": 2100,
+  "days_2100": 364,
+  "members": 256,
+  "finite": true,
+  "consecutive_ids": true,
+  "calendar_bounds": true,
+  "ordered_quantiles": true,
+  "mean_and_quantile_bounds": true
+}

@@ -1,0 +1,26 @@
+{
+  "sample": "First and last actual day of every year per staged field",
+  "per_source_maps": {
+    "ssp126_tas.npy": 172,
+    "ssp126_tasmax.npy": 172,
+    "ssp126_tasmin.npy": 172,
+    "ssp126_pr.npy": 172,
+    "ssp370_tas.npy": 172,
+    "ssp370_tasmax.npy": 172,
+    "ssp370_tasmin.npy": 172,
+    "ssp370_pr.npy": 172,
+    "ssp585_tas.npy": 172,
+    "ssp585_tasmax.npy": 172,
+    "ssp585_tasmin.npy": 172,
+    "ssp585_pr.npy": 172,
+    "reference_tasmax.npy": 60,
+    "reference_tasmin.npy": 60,
+    "reference_pr.npy": 60
+  },
+  "maps": 2244,
+  "cells_per_map": 55296,
+  "values": 124084224,
+  "native_grid_matches": true,
+  "exact_float32_match": true,
+  "padding_checked": true
+}

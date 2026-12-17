@@ -1,0 +1,59 @@
+{
+  "tile": 23,
+  "latitude_indices": [
+    92,
+    93,
+    94,
+    95
+  ],
+  "longitude_indices": [
+    0,
+    287
+  ],
+  "years": [
+    2015,
+    2100
+  ],
+  "members": 256,
+  "rows": 99072,
+  "values": 13374720,
+  "refitted_original": true,
+  "original_plan_sha256": "cc6f9fc67595a95825a0252f1f2bf6269cd81d829cb62d3912dcde9c839fdb64",
+  "paired_rebuild_temperatures_identical": true,
+  "changed_by_index": {
+    "TXx": 18,
+    "TNn": 6,
+    "SU": 0,
+    "TR": 0,
+    "FD": 0,
+    "ID": 0,
+    "WSDI": 0,
+    "CSDI": 0,
+    "GSL": 0,
+    "Rx5day": 0,
+    "CDD": 0,
+    "CWD": 0,
+    "R95p": 0,
+    "R10mm": 0,
+    "SDII": 0
+  },
+  "max_abs_by_index": {
+    "TXx": 3.0517578125e-05,
+    "TNn": 6.103515625e-05,
+    "SU": 0.0,
+    "TR": 0.0,
+    "FD": 0.0,
+    "ID": 0.0,
+    "WSDI": 0.0,
+    "CSDI": 0.0,
+    "GSL": 0.0,
+    "Rx5day": 0.0,
+    "CDD": 0.0,
+    "CWD": 0.0,
+    "R95p": 0.0,
+    "R10mm": 0.0,
+    "SDII": 0.0
+  },
+  "changed": 24,
+  "max_abs": 6.103515625e-05
+}

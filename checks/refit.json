@@ -1,0 +1,48 @@
+{
+  "training_scenarios": [
+    "ssp126",
+    "ssp370",
+    "ssp585"
+  ],
+  "test": "ssp245",
+  "members": 256,
+  "grid": [
+    192,
+    288
+  ],
+  "options": {
+    "heat": {
+      "physical": 0.0,
+      "width": 0.45,
+      "year_width": 22.0,
+      "members": 256
+    },
+    "rain": {
+      "physical": 0.0,
+      "width": 0.9,
+      "year_width": 36.0,
+      "members": 256
+    }
+  },
+  "forcing_coefficients": [
+    0.09732793554068517,
+    0.3848950441356719,
+    0.13923301310194092
+  ],
+  "ridge": 0.001,
+  "gas_response_years": [
+    2,
+    12,
+    50
+  ],
+  "state_spacing": 0.3,
+  "shared_before": 0.026480741279069766,
+  "shared_after": 0.6785065406976745,
+  "final_date": "2100-12-30",
+  "realization_weights": "equal",
+  "matched_saved_plans": true,
+  "plan_sha256": {
+    "analog_plan.npz": "352e65de73a79341d73fe8358691263a711b27d1898ec6d09a09a6596ec45f03",
+    "rain_plan.npz": "b539b4b310257ea1e05140b4764e3e4563b07457828b858ef263cddc65f5c14e"
+  }
+}

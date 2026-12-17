@@ -1,0 +1,38 @@
+{
+  "verified_files": true,
+  "complete": 3,
+  "public_scores": [
+    {
+      "variant": "main",
+      "ref": 59893971,
+      "file": "climx-main.parquet",
+      "public_score": "0.10367",
+      "previous_best_ref": 59701454,
+      "previous_best": "0.10347",
+      "change": "+0.00020",
+      "sha256": "2388715ecf4c006866296e5da34dd8b5cb5cdf144c591489cda54cb718cf95ec"
+    },
+    {
+      "variant": "uq-calendar",
+      "ref": 59894722,
+      "file": "climx-uq-calendar.parquet",
+      "public_score": "0.54149",
+      "previous_best_ref": 59837240,
+      "previous_best": "0.54100",
+      "change": "+0.00049",
+      "sha256": "670d6f95d5254c23baf90b47616bb1e5e2ac910d03292f6da2bd2c4acb0a9838"
+    },
+    {
+      "variant": "uq",
+      "ref": 59894530,
+      "file": "climx-uq.parquet",
+      "public_score": "0.54169",
+      "previous_best_ref": 59837240,
+      "previous_best": "0.54100",
+      "change": "+0.00069",
+      "sha256": "44d66c38b43f624edb968676a24fe1b2a7d1272f4d8d238faa734cb90347783f"
+    }
+  ],
+  "uq_wide_minus_calendar_only": "+0.00020",
+  "note": "Differences use the displayed public score precision. The calendar-only UQ entry is a control for the wider rainfall sampling."
+}

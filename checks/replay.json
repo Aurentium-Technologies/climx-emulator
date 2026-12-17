@@ -1,0 +1,87 @@
+{
+  "note": "Offline numerical audit. The submission records identify the exact Parquet files scored on Kaggle.",
+  "forecast": "The wide-rainfall pair was built from cached daily-index evaluations and checked against a full independent refit and inference run. The calendar-only variant uses the original donor plan.",
+  "input_release": "262ab0501be8808e909e768e489926356f6639e8",
+  "verified_netcdf_files": 5,
+  "stage_files_hashed": 15,
+  "checked_source_maps": 2244,
+  "fitted_schedules_match": true,
+  "plans": {
+    "analog_plan.npz": "352e65de73a79341d73fe8358691263a711b27d1898ec6d09a09a6596ec45f03",
+    "rain_plan.npz": "b539b4b310257ea1e05140b4764e3e4563b07457828b858ef263cddc65f5c14e"
+  },
+  "ensemble_size": 256,
+  "calendar_days": 31389,
+  "forecast_years": 86,
+  "spatial_cells": 55296,
+  "complete_strips": 48,
+  "machine": {
+    "cpu": "Intel Core i7-10810U",
+    "ram_GiB": 32,
+    "python": "3.12.3",
+    "gpu": false
+  },
+  "runtime": {
+    "workers": 5,
+    "blas_threads_per_worker": 1,
+    "full_inference_seconds": 4291.52,
+    "median_strip_seconds": 382.0,
+    "assembly_including_validation_seconds": 70.0
+  },
+  "independently_refitted_strips": {
+    "workers": 1,
+    "verified_against_full_run_byte_for_byte": {
+      "strip-00.npz": "db0c86b71c1076b9ece9ecb7f099450e323f06226e89824d2b40640176a01e1f",
+      "strip-23.npz": "046fbf97d3ec2bccc81f2102e68143a7e1e469400a4d791a829604c5bbb553de"
+    },
+    "prediction_values_checked": 29721600,
+    "fresh_fit_read_saved_weights": false
+  },
+  "weather_code_sha256": {
+    "annual.py": "67b1e3dcf9d01d02886879e29b496e07d32ac508ffcb9a2150194b378a3e6621",
+    "fit.py": "53e3be64faf7bba7a83db3a9e10e483899ce6863fe6b0472dabf1c1f8237b65a",
+    "inputs.py": "b7a91e63d5ecc7b8ca56ae2e17f2adc5a26be77d9e90e584c00abab5013f5014",
+    "model.py": "1c1664e6b09c1d2940a5ec919e30f5d5b68dcc049127515b0354f67e3451a53e",
+    "official/index_metadata.py": "24fbef759b4cb2c2f5acf3982f3f56a2598aec3f404db6f17b5733cde7af7267",
+    "official/indices_xclim.py": "37c1826584bca4c3c815e2128741f5af9026c41deda0b19c6a27cfe2311b44c2",
+    "predict.py": "4267edd93098945390c4762039962db7b34caece3aa5c34bc80245e17b9164bf",
+    "verify.py": "7c74157a33d2b2fff33729be14cea472a1e197da15eb2cff5ed1ce06ee777f30"
+  },
+  "assembler_sha256": "4f92128658d74da063b3f55a9046650d396628fd26c420e7081290de59a364fb",
+  "verification_note": "The standalone check fixed JSON array comparison in the command-line verifier. The imported verification functions, prediction code and assembly are unchanged.",
+  "verifier_imported_code_sha256": "d86c4377ec07516bc006d595508c557202025a43788fbaf9879b8cfd6c1f09fc",
+  "prediction_values_compared_with_previous_build": 713318400,
+  "differences": {
+    "main": {
+      "compared": 71331840,
+      "changed": 199,
+      "largest_abs": 3.0517578125e-05,
+      "different_indices": [
+        "TXx",
+        "TNn"
+      ],
+      "rain_identical": true,
+      "day_counts_identical": true
+    },
+    "uq": {
+      "compared": 641986560,
+      "changed": 842,
+      "largest_abs": 6.103515625e-05,
+      "different_indices": [
+        "TXx",
+        "TNn"
+      ],
+      "rain_identical": true,
+      "day_counts_identical": true
+    }
+  },
+  "chronology_on_final_files": "The four continuous-test sites were compared against the submitted wide-rainfall files.",
+  "submitted_wide_rainfall_digests": {
+    "main": "2388715ecf4c006866296e5da34dd8b5cb5cdf144c591489cda54cb718cf95ec",
+    "uq": "44d66c38b43f624edb968676a24fe1b2a7d1272f4d8d238faa734cb90347783f"
+  },
+  "direct_output_digests": {
+    "main": "233be70c08e0585a4c0e6c185628c52821afac4739142779c18465d680485a80",
+    "uq": "bbb644f5a75452309c47acb6d19157827b05a741003604daf5f76e57e53954ff"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "repository": "https://huggingface.co/datasets/isp-uv-es/ClimX",
+  "revision": "262ab0501be8808e909e768e489926356f6639e8",
+  "bytes": 132692259887,
+  "files": [
+    {
+      "path": "full/NorESM2-MM_r1i1p1f1_with_forcing_hist_train_1932_2014.nc",
+      "bytes": 31935295647,
+      "sha256": "0003d7a78aa448bb16a48d08cef070c71e9041c895dcf195868fb36d6603ea8f"
+    },
+    {
+      "path": "full/NorESM2-MM_r1i1p1f1_with_forcing_test_forcings_ssp245.nc",
+      "bytes": 1376353869,
+      "sha256": "09d4b2f843175662dad53650b3499304e4d3486142c59e8646db9b5a689b88b1"
+    },
+    {
+      "path": "full/NorESM2-MM_r1i1p1f1_with_forcing_train_ssp126.nc",
+      "bytes": 33149273169,
+      "sha256": "da8457ab9f8f9a8985d9ce36cac153808e13a7f5bf41df85b3ad600240a66f68"
+    },
+    {
+      "path": "full/NorESM2-MM_r1i1p1f1_with_forcing_train_ssp370.nc",
+      "bytes": 33122625962,
+      "sha256": "db463aa28186a65cae0f81aaf55e807db334bc33e7372ab7a5fdbb0e30584bca"
+    },
+    {
+      "path": "full/NorESM2-MM_r1i1p1f1_with_forcing_train_ssp585.nc",
+      "bytes": 33108711240,
+      "sha256": "c0417f4f31d9a85e90971bb2f9357d4bd783ae31a410934af3284ec09a88fc89"
+    }
+  ]
+}
